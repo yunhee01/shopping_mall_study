@@ -11,6 +11,7 @@ declare module '@playwright/test' {
 
 export default defineConfig({
   testDir: './tests',
+  reporter: 'html',
   use: {
     testUser: {
       username: 'standard_user',
